@@ -1,0 +1,3 @@
+/home/xj/cmakefil/Decorator/build/CMakeFiles/rebuild_cache.dir
+/home/xj/cmakefil/Decorator/build/CMakeFiles/edit_cache.dir
+/home/xj/cmakefil/Decorator/build/CMakeFiles/DOC.dir

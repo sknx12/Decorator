@@ -1,0 +1,1 @@
+/usr/bin/c++    -rdynamic CMakeFiles/DOC.dir/main.cpp.o CMakeFiles/DOC.dir/src/doco.cpp.o  -o DOC 

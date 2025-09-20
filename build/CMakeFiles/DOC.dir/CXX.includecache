@@ -1,0 +1,22 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../include/doc.h
+iostream
+-
+string
+-
+
+/home/xj/cmakefil/Decorator/src/doco.cpp
+iostream
+-
+string
+-
+doc.h
+/home/xj/cmakefil/Decorator/src/doc.h
+
